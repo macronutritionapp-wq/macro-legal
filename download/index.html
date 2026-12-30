@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>حمّل ماكرو | MACRO</title>
+<meta name="description" content="صوّر وجبتك واعرف سعراتها، مع خطة على مقاسك وهدفك.">
+<meta property="og:title" content="ماكرو | MACRO">
+<meta property="og:description" content="صوّر وجبتك واعرف سعراتها، مع خطة على مقاسك وهدفك.">
+<meta property="og:image" content="https://macronutritionapp-wq.github.io/macro-legal/download/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:-apple-system,"SF Arabic","Segoe UI",Tahoma,sans-serif;min-height:100vh;min-height:100svh;color:#1d1733;background:linear-gradient(180deg,#e9e3ff 0%,#f8f6ff 55%,#fff 100%);display:flex;flex-direction:column;align-items:center;padding:20px 24px 28px;text-align:center}
+.tip{display:none;width:100%;max-width:420px;background:#fff;border-radius:20px;padding:18px 20px;font-size:18px;line-height:1.8;text-align:right;box-shadow:0 10px 34px rgba(80,60,160,.2);position:relative}
+.tip::before{content:"";position:absolute;top:-9px;right:22px;width:20px;height:20px;background:#fff;transform:rotate(45deg);border-radius:4px}
+.tip b{color:#5b43cf}
+.dots{display:inline-block;direction:ltr;background:#1d1733;color:#fff;border-radius:99px;padding:0 11px;font-weight:700;line-height:1.5;letter-spacing:1px}
+.inapp .tip{display:block}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;max-width:420px;padding:28px 0}
+.icon{width:116px;height:116px;border-radius:27px;box-shadow:0 14px 34px rgba(91,67,207,.35)}
+h1{font-size:30px;line-height:1.45;margin-top:24px}
+p.sub{font-size:18px;line-height:1.7;color:#5d5675;margin-top:8px}
+.btn{display:block;width:100%;margin-top:28px;background:#5b43cf;color:#fff;text-decoration:none;font-size:20px;font-weight:700;padding:17px;border-radius:18px;box-shadow:0 10px 24px rgba(91,67,207,.32)}
+.btn:active{transform:scale(.98)}
+.note{font-size:15px;line-height:1.7;color:#6a6380;margin-top:14px}
+#android{display:none}
+.android #android{display:block}
+footer{font-size:14px;color:#6a6380}
+footer a{color:#5b43cf;margin:0 8px}
+</style>
+</head>
+<body>
+<div class="tip" role="note">اضغط <span class="dots" aria-label="النقاط الثلاث">•••</span> فوق، ثم اختر <b>«فتح في المتصفح»</b> <bdi>(Open in browser)</bdi> لتحميل ماكرو.</div>
+<main>
+<img class="icon" src="icon.png" alt="شعار ماكرو" width="116" height="116">
+<h1>صوّر وجبتك، واعرف سعراتها</h1>
+<p class="sub">وخطة على مقاسك وهدفك، في تطبيق ماكرو.</p>
+<a class="btn" id="store" href="https://apps.apple.com/app/id6851119563">حمّل من App Store</a>
+<p class="note">تجربة مجانية 3 أيام، ثم اشتراك.</p>
+<p class="note" id="android">ماكرو متوفر الآن للآيفون والآيباد فقط.</p>
+</main>
+<footer><a href="../privacy.html">الخصوصية</a><a href="../terms.html">الشروط</a></footer>
+<script>
+(function(){
+  var ua=navigator.userAgent||"",c=document.documentElement.classList;
+  var inApp=/musical_ly|bytedance|tiktok|trill|instagram|snapchat|FBAN|FBAV/i.test(ua);
+  if(inApp)c.add("inapp");
+  if(/android/i.test(ua))c.add("android");
+  // خارج متصفحات التطبيقات على iPhone: نفتح المتجر مباشرة.
+  if(!inApp&&/iPhone|iPod|iPad/.test(ua))setTimeout(function(){location.href=document.getElementById("store").href},600);
+})();
+</script>
+</body>
+</html>
